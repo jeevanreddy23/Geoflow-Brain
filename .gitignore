@@ -1,0 +1,12 @@
+# Obsidian workspace state (machine-specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+.DS_Store
+Thumbs.db
+
+# Licensed standards must never be committed
+001_STANDARDS/**/*.pdf
+*.tmp
+_incoming/
+_to_delete/
